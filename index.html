@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>John Doe | Full-Stack Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="https://unpkg.com/scrollreveal@4.0.9/dist/scrollreveal.min.js"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .bg-primary { background-color: #1E293B; }
+        .bg-secondary { background-color: #F8FAFC; }
+        .text-accent { color: #FB923C; }
+        .bg-accent { background-color: #FB923C; }
+        .hover\:bg-accent-dark:hover { background-color: #F97316; } /* A slightly darker orange for hover */
+        .border-accent { border-color: #FB923C; }
+        .text-medium-gray { color: #64748B; }
+        .shadow-custom { box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.05); }
+    </style>
+</head>
+<body class="bg-secondary text-slate-900">
+
+    <!-- Header -->
+    <header id="header" class="bg-white/80 backdrop-blur-md sticky top-0 z-50 shadow-sm transition-all duration-300">
+        <div class="container mx-auto px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <a href="#" class="text-2xl font-bold text-primary">John Doe</a>
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="#about" class="text-medium-gray hover:text-accent transition-colors duration-300">About</a>
+                    <a href="#projects" class="text-medium-gray hover:text-accent transition-colors duration-300">Projects</a>
+                    <a href="#contact" class="text-medium-gray hover:text-accent transition-colors duration-300">Contact</a>
+                </nav>
+                <a href="#" class="hidden md:inline-block bg-accent hover:bg-accent-dark text-white font-medium py-2 px-5 rounded-lg transition-transform duration-300 hover:scale-105">
+                    Download Resume
+                </a>
+                 <button id="mobile-menu-button" class="md:hidden text-slate-800">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+        </div>
+         <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white">
+            <a href="#about" class="block py-2 px-6 text-medium-gray hover:bg-orange-50 hover:text-accent">About</a>
+            <a href="#projects" class="block py-2 px-6 text-medium-gray hover:bg-orange-50 hover:text-accent">Projects</a>
+            <a href="#contact" class="block py-2 px-6 text-medium-gray hover:bg-orange-50 hover:text-accent">Contact</a>
+            <a href="#" class="block py-4 px-6 text-center bg-accent text-white font-medium rounded-b-lg">Download Resume</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- 🏠 Home/Hero Section -->
+        <section id="home" class="bg-white py-24 md:py-32 lg:py-40">
+            <div class="container mx-auto px-6 lg:px-8 text-center">
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-primary mb-4">
+                    John Doe
+                </h1>
+                <h2 class="text-2xl md:text-3xl lg:text-4xl font-semibold text-medium-gray mb-8">
+                    <span id="typing-effect"></span>
+                </h2>
+                <p class="max-w-3xl mx-auto text-lg text-medium-gray mb-10">
+                    A passionate full-stack developer who loves turning wild ideas into pixel-perfect reality. Currently crushing my BTech (Class of 2028).
+                </p>
+                <div class="flex justify-center items-center gap-4 flex-wrap">
+                    <a href="#projects" class="bg-accent hover:bg-accent-dark text-white text-lg font-semibold py-3 px-8 rounded-lg transition-transform duration-300 hover:scale-105 shadow-lg">
+                        View My Work
+                    </a>
+                    <a href="#contact" class="bg-transparent border-2 border-slate-300 hover:border-accent hover:text-accent text-slate-700 text-lg font-semibold py-3 px-8 rounded-lg transition-all duration-300">
+                        Let's Connect
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 👨‍💻 About Section -->
+        <section id="about" class="py-20 md:py-28 bg-secondary">
+            <div class="container mx-auto px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-primary">The Human Behind the Code</h2>
+                    <p class="text-lg text-medium-gray mt-2">A little bit about me and my technical toolbox.</p>
+                </div>
+                <div class="grid grid-cols-1 lg:grid-cols-5 gap-12 items-center">
+                    <div class="lg:col-span-2 reveal-left">
+                        <img src="https://placehold.co/500x500/FB923C/FFFFFF?text=John+Doe" alt="John Doe" class="rounded-2xl w-full h-auto object-cover shadow-xl aspect-square">
+                    </div>
+                    <div class="lg:col-span-3 reveal-right">
+                        <h3 class="text-2xl font-semibold text-primary mb-4">Hey there! I'm John.</h3>
+                        <p class="text-medium-gray leading-relaxed mb-6">
+                            My superpower? Building seamless web experiences that make users go "wow, that just works!" From crafting responsive frontends with React and Vue to architecting robust backends with Python and Django, I speak fluent code in multiple dialects. When I'm not debugging at 2 AM, you'll find me exploring the latest web technologies, creating digital designs in Illustrator, or helping teams bring their visions to life. I believe great software isn't just about clean code – it's about solving real problems for real people.
+                        </p>
+                        <h4 class="text-xl font-semibold text-primary mb-4">My Technical Toolbox</h4>
+                        <div class="flex flex-wrap gap-3">
+                            <span class="bg-orange-100 text-orange-800 text-sm font-medium px-4 py-1.5 rounded-full">JavaScript</span>
+                            <span class="bg-blue-100 text-blue-800 text-sm font-medium px-4 py-1.5 rounded-full">React</span>
+                            <span class="bg-green-100 text-green-800 text-sm font-medium px-4 py-1.5 rounded-full">Vue.js</span>
+                            <span class="bg-sky-100 text-sky-800 text-sm font-medium px-4 py-1.5 rounded-full">Python</span>
+                            <span class="bg-teal-100 text-teal-800 text-sm font-medium px-4 py-1.5 rounded-full">Django</span>
+                            <span class="bg-indigo-100 text-indigo-800 text-sm font-medium px-4 py-1.5 rounded-full">PostgreSQL</span>
+                            <span class="bg-pink-100 text-pink-800 text-sm font-medium px-4 py-1.5 rounded-full">Figma</span>
+                            <span class="bg-amber-100 text-amber-800 text-sm font-medium px-4 py-1.5 rounded-full">Illustrator</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 🚀 Projects Section -->
+        <section id="projects" class="py-20 md:py-28 bg-white">
+            <div class="container mx-auto px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-primary">From Concept to Code</h2>
+                    <p class="text-lg text-medium-gray mt-2">A selection of projects I've built.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Project Card 1 -->
+                    <div class="bg-white rounded-xl shadow-custom overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 reveal-card">
+                        <img src="https://placehold.co/600x400/1E293B/F8FAFC?text=Project+One" alt="Project One" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-primary mb-2">E-Commerce Platform</h3>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="text-xs font-semibold bg-blue-100 text-blue-800 px-2 py-1 rounded-full">React</span>
+                                <span class="text-xs font-semibold bg-teal-100 text-teal-800 px-2 py-1 rounded-full">Django</span>
+                            </div>
+                            <p class="text-medium-gray mb-4 text-sm">A full-featured online store with payment integration and user accounts.</p>
+                            <div class="flex items-center gap-4">
+                                <a href="#" class="text-accent font-semibold hover:underline">Live Demo →</a>
+                                <a href="#" class="text-medium-gray hover:text-primary">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                     <!-- Project Card 2 -->
+                    <div class="bg-white rounded-xl shadow-custom overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 reveal-card" style="animation-delay: 100ms;">
+                        <img src="https://placehold.co/600x400/64748B/FFFFFF?text=Project+Two" alt="Project Two" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-primary mb-2">Task Management App</h3>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="text-xs font-semibold bg-green-100 text-green-800 px-2 py-1 rounded-full">Vue.js</span>
+                                <span class="text-xs font-semibold bg-red-100 text-red-800 px-2 py-1 rounded-full">Firebase</span>
+                            </div>
+                            <p class="text-medium-gray mb-4 text-sm">A real-time collaborative tool to manage team projects and tasks.</p>
+                             <div class="flex items-center gap-4">
+                                <a href="#" class="text-accent font-semibold hover:underline">Live Demo →</a>
+                                <a href="#" class="text-medium-gray hover:text-primary">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                     <!-- Project Card 3 -->
+                    <div class="bg-white rounded-xl shadow-custom overflow-hidden group transform hover:-translate-y-2 transition-all duration-300 reveal-card" style="animation-delay: 200ms;">
+                        <img src="https://placehold.co/600x400/FB923C/1E293B?text=Project+Three" alt="Project Three" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-primary mb-2">Portfolio Website V1</h3>
+                             <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="text-xs font-semibold bg-yellow-100 text-yellow-800 px-2 py-1 rounded-full">HTML</span>
+                                <span class="text-xs font-semibold bg-purple-100 text-purple-800 px-2 py-1 rounded-full">CSS</span>
+                                <span class="text-xs font-semibold bg-pink-100 text-pink-800 px-2 py-1 rounded-full">JavaScript</span>
+                            </div>
+                            <p class="text-medium-gray mb-4 text-sm">My first personal portfolio, built with vanilla web technologies.</p>
+                             <div class="flex items-center gap-4">
+                                <a href="#" class="text-accent font-semibold hover:underline">Live Demo →</a>
+                                <a href="#" class="text-medium-gray hover:text-primary">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 📬 Contact Section -->
+        <section id="contact" class="py-20 md:py-28 bg-primary text-white">
+            <div class="container mx-auto px-6 lg:px-8">
+                 <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold">Let's Create Together</h2>
+                    <p class="text-lg text-slate-400 mt-2">Have a project in mind or just want to say hi? Feel free to reach out.</p>
+                    <div class="mt-4 inline-flex items-center gap-2 bg-green-200/20 text-green-300 text-sm font-medium px-4 py-1.5 rounded-full">
+                        <span class="w-2 h-2 bg-green-400 rounded-full"></span>
+                        Currently Available for New Opportunities
+                    </div>
+                </div>
+                <div class="max-w-2xl mx-auto">
+                    <form action="#" method="POST" class="space-y-6">
+                        <div>
+                            <label for="name" class="sr-only">Name</label>
+                            <input type="text" name="name" id="name" autocomplete="name" required class="w-full bg-slate-700/50 border border-slate-600 rounded-lg px-4 py-3 text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-accent" placeholder="Your Name">
+                        </div>
+                        <div>
+                            <label for="email" class="sr-only">Email</label>
+                            <input type="email" name="email" id="email" autocomplete="email" required class="w-full bg-slate-700/50 border border-slate-600 rounded-lg px-4 py-3 text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-accent" placeholder="Your Email">
+                        </div>
+                        <div>
+                            <label for="message" class="sr-only">Message</label>
+                            <textarea name="message" id="message" rows="4" required class="w-full bg-slate-700/50 border border-slate-600 rounded-lg px-4 py-3 text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-accent" placeholder="Your Message"></textarea>
+                        </div>
+                        <div>
+                            <button type="submit" class="w-full bg-accent hover:bg-accent-dark text-white text-lg font-semibold py-3 px-8 rounded-lg transition-transform duration-300 hover:scale-105 shadow-lg">
+                                Send Message
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-secondary">
+        <div class="container mx-auto px-6 lg:px-8 py-8">
+            <div class="flex flex-col md:flex-row justify-between items-center text-center md:text-left gap-4">
+                <p class="text-medium-gray text-sm">&copy; 2025 John Doe. All rights reserved.</p>
+                <div class="flex items-center space-x-6">
+                    <a href="https://github.com/johntester" target="_blank" class="text-medium-gray hover:text-accent transition-colors">
+                        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.168 6.839 9.492.5.092.682-.217.682-.482 0-.237-.009-.868-.014-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.03-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.203 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.338 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.001 10.001 0 0022 12c0-5.523-4.477-10-10-10z" clip-rule="evenodd" /></svg>
+                    </a>
+                     <a href="#" target="_blank" class="text-medium-gray hover:text-accent transition-colors"> <!-- LinkedIn Link -->
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                    </a>
+                    <a href="mailto:john@gmail.com" class="text-medium-gray hover:text-accent transition-colors">
+                         <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6zm-2 0l-8 5-8-5h16zm0 12H4V8l8 5 8-5v10z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Typing effect
+        document.addEventListener('DOMContentLoaded', function() {
+            var typed = new Typed('#typing-effect', {
+                strings: [
+                    'Full-Stack Developer',
+                    'Digital Problem Solver',
+                    'Crafting Web Experiences',
+                    'Code + Creativity = Magic ✨'
+                ],
+                typeSpeed: 50,
+                backSpeed: 30,
+                backDelay: 1500,
+                loop: true,
+                smartBackspace: true
+            });
+        });
+
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        // Close mobile menu when a link is clicked
+        const mobileMenuLinks = mobileMenu.querySelectorAll('a');
+        mobileMenuLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Sticky header shadow on scroll
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 10) {
+                header.classList.add('shadow-md');
+                header.classList.remove('shadow-sm');
+            } else {
+                header.classList.remove('shadow-md');
+                header.classList.add('shadow-sm');
+            }
+        });
+
+        // ScrollReveal animations
+        const sr = ScrollReveal({
+            distance: '50px',
+            duration: 1500,
+            easing: 'cubic-bezier(0.5, 0, 0, 1)',
+            reset: false,
+        });
+
+        sr.reveal('h1, h2, #home p, #home .flex', { origin: 'top', interval: 100 });
+        sr.reveal('.reveal-left', { origin: 'left' });
+        sr.reveal('.reveal-right', { origin: 'right' });
+        sr.reveal('.reveal-card', { origin: 'bottom', interval: 200 });
+        sr.reveal('#contact h2, #contact p, #contact form', { origin: 'bottom', interval: 100 });
+
+    </script>
+</body>
+</html>
